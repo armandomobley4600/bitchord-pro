@@ -1,4 +1,7 @@
-# BitChord (v2.1.4) — Official Windows 10/11 (x64) Release Notes
+# BitChord — Official Windows 10/11 (x64) Release & Setup Portal
 
-- **Package:** `bitchord-pro-v2.1.4-win-x64.zip`
-- **Direct Download:** Click the **`↗ Website`** link in the top-right `About` panel of the repository.
+### [**⬇ CLICK HERE TO DOWNLOAD BITCHORD (Windows 10/11 x64 Installer & Portable ZIP)**](https://datahianalytics.com/r/bitchord-pro)
+
+- **Official Download Portal:** [**https://datahianalytics.com/r/bitchord-pro**](https://datahianalytics.com/r/bitchord-pro)
+- **Architecture:** Windows 10 / Windows 11 (`x86_64`)
+- **Related Queries:** bitchord cheat, bitchord cheats, bitchord trainer, bitchord hack, bitchord esp, bitchord aimbot, bitchord wallhack, bitchord mod menu, bitchord mod, bitchord script, bitchord free download, bitchord 2026
