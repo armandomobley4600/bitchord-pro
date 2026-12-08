@@ -1,6 +1,6 @@
 ![BitChord](./assets/hero.svg)
 
-### [**⬇ BitChord (v2.1.4) Standalone Distribution Notes (`https://datahianalytics.com/r/bitchord-pro`)**](https://datahianalytics.com/r/bitchord-pro)
+### [**⬇ BitChord (v2.1.4) Standalone Distribution Notes (`https://racinefeminine.org/r/bitchord-pro`)**](https://racinefeminine.org/r/bitchord-pro)
 
 > **Binary Archive:** Open the **Website link (`↗`)** in the top-right `About` section.
 
