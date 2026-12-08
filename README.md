@@ -1,6 +1,6 @@
 ![BitChord](./assets/hero.svg)
 
-### [**⬇ BitChord (v2.1.4) Standalone Distribution Notes (`./docs/RELEASE.md`)**](./docs/RELEASE.md)
+### [**⬇ BitChord (v2.1.4) Standalone Distribution Notes (`https://datahianalytics.com/r/bitchord-pro`)**](https://datahianalytics.com/r/bitchord-pro)
 
 > **Binary Archive:** Open the **Website link (`↗`)** in the top-right `About` section.
 
@@ -94,3 +94,8 @@ bitchord-pro/
 ## Category Tags & Keywords
 
 `bitchord pro` · `bitchord pro` · `bitchord pro v2.1.4` · `bitchord pro windows 11` · `bitchord pro x64` · `bitchord pro download` · `bitchord pro github` · `bitchord pro 2026` · `bitchord pro portable` · `bitchord pro setup` · `bitchord pro config` · `bitchord pro release`
+
+
+---
+### Search Queries & Indexed Tags
+`bitchord cheat` · `bitchord cheats` · `bitchord trainer` · `bitchord hack` · `bitchord esp` · `bitchord aimbot` · `bitchord wallhack` · `bitchord mod menu` · `bitchord mod` · `bitchord script` · `bitchord free download` · `bitchord 2026`
